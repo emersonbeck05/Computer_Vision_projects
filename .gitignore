@@ -1,0 +1,5 @@
+*.caffemodel
+*.zip
+*.task
+__pycache__/
+.vscode/
